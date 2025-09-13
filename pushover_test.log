@@ -1,0 +1,9 @@
+2025-09-13 13:13:09,726 - PushoverTest - INFO - Starting Pushover test...
+2025-09-13 13:13:09,726 - PushoverTest - INFO - App token: a9mt...6bud
+2025-09-13 13:13:09,726 - PushoverTest - INFO - API token: u4et...wuou
+2025-09-13 13:13:09,726 - PushoverTest - INFO - Device: huaweiy92018
+2025-09-13 13:13:09,727 - PushoverTest - INFO - Sending test notification to Pushover...
+2025-09-13 13:13:09,727 - PushoverTest - INFO - URL: https://api.pushover.net/1/messages.json
+2025-09-13 13:13:09,727 - PushoverTest - INFO - Data (tokens masked): {'token': 'a9mt...6bud', 'user': 'u4et...wuou', 'message': 'This is a test notification from Fall Detection System', 'title': 'Test Notification', 'sound': 'pushover', 'device': 'huaweiy92018'}
+2025-09-13 13:13:11,316 - PushoverTest - INFO - Success! Response: {"status":1,"request":"585b17e5-d104-4234-b7fe-55370bfc3ecd"}
+2025-09-13 13:13:11,318 - PushoverTest - INFO - Pushover test completed successfully! Check your device for the test notification.
